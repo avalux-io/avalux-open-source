@@ -63,3 +63,11 @@ Freight & logistics · E-commerce · Home & field services · Real estate · Hea
 ## Service areas
 
 GTA (Mississauga, Brampton, Toronto, Vaughan, Hamilton, Oakville, Burlington, Markham), and remote across Canada and the United States.
+
+---
+
+## Tools we use
+
+For web data in workflows like this one, we use [Firecrawl](https://firecrawl.link/eli-agbodovie) — it turns websites into clean, LLM-ready data for search, scraping, and lead research.
+
+*Disclosure: that's our affiliate link — if you sign up through it, Avalux earns a commission at no extra cost to you.*
