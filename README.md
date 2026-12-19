@@ -26,6 +26,12 @@ Production-ready Docker setup for self-hosted [n8n](https://n8n.io), the open-so
 **Tech:** Docker Compose, n8n, Caddy, Postgres, Redis.
 **For:** SMB ops leaders, agencies, founders who want owned infrastructure instead of a SaaS subscription.
 
+### 🔎 [firecrawl-lead-signal-toolkit](https://github.com/avalux-io/firecrawl-lead-signal-toolkit)
+Point it at a list of prospect websites; it scrapes each one to clean markdown with Firecrawl, scores six growth signals (hiring, online booking, pricing, multi-location, growth language, contact path), and writes a ranked lead sheet. Score first — spend enrichment credits only on the prospects that earn it.
+
+**Tech:** Python (stdlib only), Firecrawl API.
+**For:** outbound teams, agencies, and BDMs building lead lists.
+
 ## Why open source?
 
 Three reasons:
